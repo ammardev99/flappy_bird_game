@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../game_io.dart';
+
 class GameOverScreen extends StatelessWidget {
   final FlappyBirdGame game;
 
