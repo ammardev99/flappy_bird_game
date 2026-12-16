@@ -5,6 +5,7 @@ class MainMenuScreen extends StatelessWidget {
   final FlappyBirdGame game;
   static const String id = 'mainMenu';
 
+  // ignore: use_super_parameters
   const MainMenuScreen({Key? key, required this.game}) : super(key: key);
 
   @override

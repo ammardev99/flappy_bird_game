@@ -5,6 +5,7 @@ import '../game_io.dart';
 class GameOverScreen extends StatelessWidget {
   final FlappyBirdGame game;
 
+  // ignore: use_super_parameters
   const GameOverScreen({Key? key, required this.game}) : super(key: key);
 
   @override

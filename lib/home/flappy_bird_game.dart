@@ -1,10 +1,9 @@
-import 'package:flame/components.dart';
-import 'package:flame/events.dart';
-import 'package:flame/game.dart';
-import 'package:flame/input.dart';
+import 'package:flappy_bird_game/flame_io.dart';
 import 'package:flappy_bird_game/game_io.dart';
+import 'package:flame/input.dart';
 import 'package:flutter/painting.dart';
 
+// ignore: deprecated_member_use
 class FlappyBirdGame extends FlameGame with TapDetector, HasCollisionDetection {
   FlappyBirdGame();
 

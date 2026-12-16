@@ -1,10 +1,18 @@
 // Screens
-export './screens/game_over_screen.dart';
-export './screens/main_menu_screen.dart';
+export 'home/game_over_screen.dart';
+export 'home/main_menu_screen.dart';
+export 'home/flappy_bird_game.dart';
 
-// Game
+// Game Config
 export 'config/assets.dart';
-export './game/bird_movement.dart';
-export './game/configuration.dart';
-export './game/flappy_bird_game.dart';
-export './game/pipe_position.dart';
+export 'config/bird_movement.dart';
+export 'config/configuration.dart';
+export 'config/pipe_position.dart';
+
+// Widgets
+export './widgets/background.dart';
+export './widgets/bird.dart';
+export './widgets/clouds.dart';
+export './widgets/ground.dart';
+export './widgets/pipe_group.dart';
+export './widgets/pipe.dart';
