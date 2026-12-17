@@ -12,12 +12,12 @@ class Ground extends ParallaxComponent<FlappyBirdGame>
     position = Vector2(0, gameRef.size.y - Config.groundHeight);
     size = Vector2(gameRef.size.x, Config.groundHeight);
 
-    final ground = await Flame.images.load(Assets.ground);
+    final groundImage = await Flame.images.load(Assets.ground);
     parallax = Parallax(
       [
         ParallaxLayer(
           ParallaxImage(
-            ground,
+            groundImage,
             fill: LayerFill.height,
             repeat: ImageRepeat.repeatX,
           ),
@@ -26,12 +26,7 @@ class Ground extends ParallaxComponent<FlappyBirdGame>
       baseVelocity: Vector2(-Config.gameSpeed, 0),
     );
 
-    add(
-      RectangleHitbox(
-        position: Vector2.zero(),
-        size: Vector2(size.x, size.y),
-      ),
-    );
+    add(RectangleHitbox(size: size));
   }
 
   @override
@@ -40,35 +35,3 @@ class Ground extends ParallaxComponent<FlappyBirdGame>
     parallax?.baseVelocity = Vector2(-Config.gameSpeed, 0);
   }
 }
-
-
-// import 'package:flappy_bird_game/flame_io.dart';
-// import 'package:flappy_bird_game/game_io.dart';
-
-// class Ground extends ParallaxComponent<FlappyBirdGame>
-//     // ignore: deprecated_member_use
-//     with HasGameRef<FlappyBirdGame> {
-//   Ground();
-
-//   @override
-//   Future<void> onLoad() async {
-//     final ground = await Flame.images.load(Assets.ground);
-//     parallax = Parallax([
-//       ParallaxLayer(
-//         ParallaxImage(ground, fill: LayerFill.none),
-//       ),
-//     ]);
-//     add(
-//       RectangleHitbox(
-//         position: Vector2(0, gameRef.size.y - Config.groundHeight),
-//         size: Vector2(gameRef.size.x, Config.groundHeight),
-//       ),
-//     );
-//   }
-
-//   @override
-//   void update(double dt) {
-//     super.update(dt);
-//     parallax?.baseVelocity.x = Config.gameSpeed;
-//   }
-// }

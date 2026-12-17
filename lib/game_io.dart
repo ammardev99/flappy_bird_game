@@ -6,6 +6,7 @@ export 'home/flappy_bird_game.dart';
 // Game Config
 export 'config/assets.dart';
 export 'config/bird_movement.dart';
+// export 'config/configuration.dart';
 export 'config/configuration.dart';
 export 'config/pipe_position.dart';
 
@@ -16,3 +17,4 @@ export './widgets/clouds.dart';
 export './widgets/ground.dart';
 export './widgets/pipe_group.dart';
 export './widgets/pipe.dart';
+export './widgets/speaker_sound.dart';

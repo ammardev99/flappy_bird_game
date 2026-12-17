@@ -1,40 +1,25 @@
 class Assets {
-  static const background = 'background.png';
-  static const backgorund = background;
-  static const ground = 'ground.png';
-  static const clouds = 'clouds.png';
-  static const pipe = 'pipe.png';
-  static const pipeRotated = 'pipe_rotated.png';
+  Assets._();
 
-  static const birdMidFlap = 'bird_midflap.png';
-  static const birdUpFlap = 'bird_upflap.png';
-  static const birdDownFlap = 'bird_downflap.png';
+  // Flame image assets (loaded relative to Flame's default images prefix)
+  static const String background = 'background.png';
+  static const String ground = 'ground.png';
+  static const String clouds = 'clouds.png';
+  static const String pipe = 'pipe.png';
+  static const String pipeRotated = 'pipe_rotated.png';
 
-  static const gameOver = 'assets/images/gameover.png';
-  static const menu = 'assets/images/menu.jpg';
-  static const message = 'assets/images/message.png';
+  static const String birdMidFlap = 'bird_midflap.png';
+  static const String birdUpFlap = 'bird_upflap.png';
+  static const String birdDownFlap = 'bird_downflap.png';
 
-  static const flying = 'fly.wav';
-  static const collision = 'collision.wav';
-  static const point = 'point.wav';
+  // Flutter UI / overlay image assets
+  static const String gameOver = 'assets/images/gameover.png';
+  static const String menu = 'assets/images/menu.jpg';
+  static const String message = 'assets/images/message.png';
+
+  // Audio assets (loaded via FlameAudio)
+  static const String flying = 'fly.wav';
+  static const String collision = 'collision.wav';
+  static const String point = 'point.wav';
 }
 
-// class Assets {
-//   static const backgorund = 'background.png';
-//   static const ground = 'ground.png';
-//   static const clouds = 'clouds.png';
-//   static const pipe = 'pipe.png';
-//   static const pipeRotated = 'pipe_rotated.png';
-
-//   static const birdMidFlap = 'bird_midflap.png';
-//   static const birdUpFlap = 'bird_upflap.png';
-//   static const birdDownFlap = 'bird_downflap.png';
-
-//   static const gameOver = 'assets/images/gameover.png';
-//   static const menu = 'assets/images/menu.jpg';
-//   static const message = 'assets/images/message.png';
-
-//   static const flying = 'fly.wav';
-//   static const collision = 'collision.wav';
-//   static const point = 'point.wav';
-// }

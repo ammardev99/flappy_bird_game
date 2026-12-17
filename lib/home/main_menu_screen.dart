@@ -13,22 +13,36 @@ class MainMenuScreen extends StatelessWidget {
     game.pauseEngine();
 
     return Scaffold(
-      body: GestureDetector(
-        onTap: () {
-          game.overlays.remove('mainMenu');
-          game.resumeEngine();
-        },
-        child: Container(
-          width: double.infinity,
-          height: double.infinity,
-          decoration: const BoxDecoration(
-            image: DecorationImage(
-              image: AssetImage(Assets.menu),
-              fit: BoxFit.cover,
+      body: Stack(
+        children: [
+          GestureDetector(
+            behavior: HitTestBehavior.opaque,
+            onTap: () {
+              game.overlays.remove(MainMenuScreen.id);
+              game.resumeEngine();
+            },
+            child: Container(
+              width: double.infinity,
+              height: double.infinity,
+              decoration: const BoxDecoration(
+                image: DecorationImage(
+                  image: AssetImage(Assets.menu),
+                  fit: BoxFit.cover,
+                ),
+              ),
+              child: Image.asset(Assets.message),
             ),
           ),
-          child: Image.asset(Assets.message),
-        ),
+          SafeArea(
+            child: Align(
+              alignment: Alignment.topRight,
+              child: Padding(
+                padding: const EdgeInsets.all(12),
+                child: SpeakerButton(game: game),
+              ),
+            ),
+          ),
+        ],
       ),
     );
   }

@@ -1,10 +1,7 @@
-import 'package:flame/flame.dart';
-import 'package:flame/game.dart';
+import 'package:flappy_bird_game/flame_io.dart';
 import 'package:flappy_bird_game/game_io.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-
-// import 'screens/game_over_screen.dart';
 
 Future<void> main() async {
   SystemChrome.setSystemUIOverlayStyle(
